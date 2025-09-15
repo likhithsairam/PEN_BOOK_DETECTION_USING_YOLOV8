@@ -1,0 +1,13 @@
+names:
+- Book
+- Pen
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: pen-book-detection-c7cek
+  url: https://universe.roboflow.com/likhithworkspace/pen-book-detection-c7cek/dataset/1
+  version: 1
+  workspace: likhithworkspace
+test: /content/datasets/Pen-Book-Detection/test
+train: /content/datasets/Pen-Book-Detection/train
+val: /content/datasets/Pen-Book-Detection/valid
